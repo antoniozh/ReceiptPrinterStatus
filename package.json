@@ -8,6 +8,8 @@
           "require": "./dist/receipt-printer-status.umd.js",
           "script": "./dist/receipt-printer-status.umd.js"
       }
+      "import": "./dist/receipt-printer-status.esm.js",
+      "require": "./dist/receipt-printer-status.umd.js"
   },
   "module": "src/main.js",
   "repository": {
